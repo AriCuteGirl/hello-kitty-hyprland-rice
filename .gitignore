@@ -1,2 +1,3 @@
 rice/art/*.png
+!rice/art/kitty.png
 brave-theme/*.pak

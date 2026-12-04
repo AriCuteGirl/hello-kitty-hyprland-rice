@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Builds the rice's images, so no Sanrio art ships in this repo.
-#   fastfetch.png  terminal logo (your own picture, or a pixel bow)
+# Builds the rice's images.
+#   fastfetch.png  terminal logo (art/kitty.png, or your own picture)
 #   lock.png       hyprlock background (your own picture, or berry polka dots)
 #   preview.png    card picture for the rice switcher
 #
@@ -19,30 +19,14 @@ LOCAL_CONF="${XDG_CONFIG_HOME:-$HOME/.config}/hypr-rices/hello-kitty.local.conf"
 command -v ffmpeg >/dev/null || { echo "make-art.sh: ffmpeg is missing, no pictures made" >&2; exit 0; }
 ff(){ ffmpeg -v error -y "$@"; }
 
-BOW=0xFF3B5C; EDGE=0xB0123A; SHINE=0xFF8FB1; KNOT=0xE0284A
-
 # ---------- fastfetch logo ----------
+# Default: the Hello Kitty picture that ships with the rice (art/kitty.png).
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 FASTFETCH_IMAGE="${FASTFETCH_IMAGE:+$(eval echo "$FASTFETCH_IMAGE")}"
-if [[ -n "${FASTFETCH_IMAGE:-}" && -f "$FASTFETCH_IMAGE" ]]; then
+[[ -n "${FASTFETCH_IMAGE:-}" && -f "$FASTFETCH_IMAGE" ]] || FASTFETCH_IMAGE="$HERE/kitty.png"
+if [[ -f "$FASTFETCH_IMAGE" ]]; then
   ff -i "$FASTFETCH_IMAGE" -vf "scale='if(gt(ih,600),-2,iw)':'min(ih,600)':flags=lanczos,format=rgba" "$OUT/fastfetch.png"
   echo "fastfetch.png: $FASTFETCH_IMAGE"
-else
-  # 16x11 pixel bow on a transparent background, blown up 30x
-  b(){ printf 'drawbox=x=%s:y=%s:w=%s:h=%s:c=%s@1:t=fill:replace=1,' "$@"; }
-  chain="format=rgba,"
-  # outlines
-  chain+=$(b 1 2 6 7 $EDGE)$(b 0 3 1 5 $EDGE)$(b 2 1 3 1 $EDGE)$(b 2 9 3 1 $EDGE)
-  chain+=$(b 9 2 6 7 $EDGE)$(b 15 3 1 5 $EDGE)$(b 11 1 3 1 $EDGE)$(b 11 9 3 1 $EDGE)
-  # wings
-  chain+=$(b 1 3 5 5 $BOW)$(b 2 2 3 1 $BOW)$(b 2 8 3 1 $BOW)
-  chain+=$(b 10 3 5 5 $BOW)$(b 11 2 3 1 $BOW)$(b 11 8 3 1 $BOW)
-  # shine
-  chain+=$(b 2 3 2 1 $SHINE)$(b 2 4 1 1 $SHINE)$(b 12 3 2 1 $SHINE)$(b 12 4 1 1 $SHINE)
-  # knot
-  chain+=$(b 6 3 4 5 $EDGE)$(b 7 4 2 3 $KNOT)$(b 7 4 1 1 $SHINE)
-  chain+="scale=480:330:flags=neighbor"
-  ff -f lavfi -i "color=c=black@0:s=16x11,format=rgba" -vf "$chain" -frames:v 1 "$OUT/fastfetch.png"
-  echo "fastfetch.png: pixel bow (set FASTFETCH_IMAGE in $LOCAL_CONF to use your own picture)"
 fi
 
 # ---------- lock screen ----------

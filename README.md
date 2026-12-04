@@ -2,6 +2,12 @@
 
 A pastel Hello Kitty rice for **Hyprland 0.57+** (Lua config) with the Noctalia shell, made for the [Rice Switcher](https://github.com/AriCuteGirl/hypr-rice-switcher): pink borders on the window you're using, baby blue on the rest, a lavender-dark bar and launcher, light-blue text and a Hello Kitty fastfetch.
 
+## Preview
+
+[![Hello Kitty rice preview](docs/preview.jpg)](https://github.com/AriCuteGirl/hello-kitty-hyprland-rice/releases/download/v1.0.0/hello-kitty-rice-preview.mp4)
+
+▶ **[Watch the preview video](https://github.com/AriCuteGirl/hello-kitty-hyprland-rice/releases/download/v1.0.0/hello-kitty-rice-preview.mp4)** (1:39): terminal, Spotify, launcher, Burrow, Islet and switching rices.
+
 ## What it themes
 
 | Part | Look |
@@ -42,11 +48,11 @@ Needs: `ttf-nunito` (bar and lock-screen font), `ttf-jetbrains-mono-nerd`, `noto
 
 ## Pictures
 
-No Sanrio art ships in this repo. When the rice is added, `rice/art/make-art.sh` draws a pixel bow and polka dots. To use your own Hello Kitty pictures, create `~/.config/hypr-rices/hello-kitty.local.conf`:
+The fastfetch picture is the Hello Kitty in `rice/art/kitty.png`. The lock screen gets lavender polka dots. To use your own pictures, create `~/.config/hypr-rices/hello-kitty.local.conf`:
 
 ```bash
-FASTFETCH_IMAGE="$HOME/Pictures/kitty.png"   # a transparent PNG works best
-LOCK_IMAGE="$HOME/Pictures/kitty-lock.png"
+FASTFETCH_IMAGE="$HOME/Pictures/my-kitty.png"   # a transparent PNG works best
+LOCK_IMAGE="$HOME/Pictures/my-lockscreen.png"
 ```
 
 then add the rice again (`hypr-rice add ...`) to rebuild them.
@@ -66,4 +72,4 @@ Then run `hypr-rice apply hello-kitty`.
 
 ## License
 
-MIT. Hello Kitty is a trademark of Sanrio; this is an unofficial fan rice and ships no Sanrio artwork.
+MIT for the code and configs. Hello Kitty is a trademark of Sanrio; this is an unofficial fan rice. The pictures belong to their owners.
