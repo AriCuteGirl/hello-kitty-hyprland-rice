@@ -4,9 +4,9 @@ A pastel Hello Kitty rice for **Hyprland 0.57+** (Lua config) with the Noctalia 
 
 ## Preview
 
-[![Hello Kitty rice preview](docs/preview.jpg)](https://github.com/AriCuteGirl/hello-kitty-hyprland-rice/releases/download/v1.0.0/hello-kitty-rice-preview.mp4)
+![Animated preview of the Hello Kitty rice](docs/preview.gif)
 
-▶ **[Watch the preview video](https://github.com/AriCuteGirl/hello-kitty-hyprland-rice/releases/download/v1.0.0/hello-kitty-rice-preview.mp4)** (1:39): terminal, Spotify, launcher, Burrow, Islet and switching rices.
+▶ **[Watch or download the full 1:39 preview video](https://github.com/AriCuteGirl/hello-kitty-hyprland-rice/releases/download/v1.0.0/hello-kitty-rice-preview.mp4)**: terminal, Spotify, launcher, Burrow, Islet and switching rices.
 
 ## What it themes
 
