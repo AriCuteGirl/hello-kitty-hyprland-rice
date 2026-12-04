@@ -1,0 +1,16 @@
+/* Hello Kitty rice: small touches on top of the colours in color.ini */
+
+/* rounded panels like the rice's windows */
+.Root__nav-bar, .Root__main-view, .Root__right-sidebar, .main-nowPlayingBar-container {
+  border-radius: 10px;
+}
+
+/* progress and volume bars: pink filled part, blue when hovered */
+.x-progressBar-fillColor { background-color: var(--spice-button) !important; }
+.progress-bar:hover .x-progressBar-fillColor { background-color: var(--spice-notification) !important; }
+
+/* text you select gets the soft pink */
+::selection { background: rgba(255, 181, 232, 0.35); color: var(--spice-text); }
+
+/* links and the "now playing" song name in dusty pink */
+.main-trackInfo-name a, .main-trackList-rowTitle[data-encore-id] { color: #E8A0B4; }

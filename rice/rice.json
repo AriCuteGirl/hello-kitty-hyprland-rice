@@ -1,0 +1,93 @@
+{
+  "id": "hello-kitty",
+  "name": "Hello Kitty",
+  "description": "Pastel Hello Kitty night: pink active and baby-blue inactive borders, lavender-dark bar and launcher, light-blue text, Hello Kitty fastfetch.",
+  "colors": [
+    "#221C2A",
+    "#2A2333",
+    "#FFB5E8",
+    "#E8A0B4",
+    "#FBD3E9",
+    "#A8D8EA",
+    "#6FA9C6",
+    "#D6EEF8"
+  ],
+  "theme": {
+    "accent": "#FFB5E8",
+    "accent2": "#A8D8EA",
+    "bg": "#2A2333"
+  },
+  "fonts": [
+    "Nunito"
+  ],
+  "preview": "art/preview.png",
+  "art": "art/make-art.sh",
+  "files": [
+    {
+      "src": "hypr/look.lua",
+      "dest": "~/.config/hypr/custom/rice.lua",
+      "overlay": true
+    },
+    {
+      "src": "kitty/rice-theme.conf",
+      "dest": "~/.config/kitty/rice-theme.conf",
+      "overlay": true
+    },
+    {
+      "src": "noctalia/zz-rice.toml",
+      "dest": "~/.config/noctalia/zz-rice.toml",
+      "overlay": true
+    },
+    {
+      "src": "noctalia/zz-rice-launcher.toml",
+      "dest": "~/.config/noctalia/zz-rice-launcher.toml",
+      "overlay": true
+    },
+    {
+      "src": "noctalia/palettes/HelloKitty.json",
+      "dest": "~/.config/noctalia/palettes/HelloKitty.json"
+    },
+    {
+      "src": "hyprlock/hyprlock.conf",
+      "dest": "~/.config/hypr/hyprlock.conf"
+    },
+    {
+      "src": "fastfetch/config.jsonc",
+      "dest": "~/.config/fastfetch/config.jsonc"
+    },
+    {
+      "src": "fuzzel/fuzzel.ini",
+      "dest": "~/.config/fuzzel/fuzzel.ini"
+    },
+    {
+      "src": "fish/zz-rice.fish",
+      "dest": "~/.config/fish/conf.d/zz-rice.fish",
+      "overlay": true
+    },
+    {
+      "src": "halloy/Hello Kitty.toml",
+      "dest": "~/.config/halloy/themes/Hello Kitty.toml"
+    },
+    {
+      "src": "spicetify/color.ini",
+      "dest": "~/.config/spicetify/Themes/HelloKitty/color.ini"
+    },
+    {
+      "src": "spicetify/user.css",
+      "dest": "~/.config/spicetify/Themes/HelloKitty/user.css"
+    }
+  ],
+  "wallpaper": {
+    "default": "keep",
+    "choices": [
+      {
+        "name": "Keep my wallpaper",
+        "target": "keep"
+      }
+    ]
+  },
+  "noctalia_scheme": [
+    "custom",
+    "HelloKitty"
+  ]
+}

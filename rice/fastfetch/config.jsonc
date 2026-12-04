@@ -1,0 +1,95 @@
+// Hello Kitty rice: fastfetch (same layout as the Gravity Falls rice, Hello Kitty colours)
+// @RICE_DIR@ is filled in by hypr-rice when the rice is applied.
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "kitty-icat",
+    "source": "@RICE_DIR@/art/fastfetch.png",
+    "width": 15,
+    "height": 10,
+    "padding": {
+      "top": 2,
+      "left": 4,
+      "right": 4
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "color": {
+      "output": "#FFE3EC"
+    }
+  },
+  "modules": [
+    "break",
+    {
+      "type": "os",
+      "key": "   OS",
+      "keyColor": "#F7C6D9"
+    },
+    {
+      "type": "kernel",
+      "key": "   Kernel",
+      "keyColor": "#FF8FB1"
+    },
+    {
+      "type": "uptime",
+      "key": " 󰅐  Uptime",
+      "keyColor": "#D9B8FF"
+    },
+    {
+      "type": "packages",
+      "key": " 󰏖  Packages",
+      "keyColor": "#FFC9A8",
+      "format": "{all}"
+    },
+    {
+      "type": "shell",
+      "key": "   Shell",
+      "keyColor": "#FFD54F"
+    },
+    {
+      "type": "wm",
+      "key": "   WM",
+      "keyColor": "#A8E6CF"
+    },
+    {
+      "type": "terminal",
+      "key": "   Terminal",
+      "keyColor": "#B8C4FF"
+    },
+    {
+      "type": "cpu",
+      "key": "   CPU",
+      "keyColor": "#FFFFFF",
+      "format": "{name} ({cores-logical})"
+    },
+    {
+      "type": "gpu",
+      "key": " 󰢮  GPU",
+      "keyColor": "#FFB3CB",
+      "format": "{name}"
+    },
+    {
+      "type": "memory",
+      "key": "   Memory",
+      "keyColor": "#FFE58A"
+    },
+    {
+      "type": "swap",
+      "key": " 󰾴  Swap",
+      "keyColor": "#FF3B5C"
+    },
+    {
+      "type": "disk",
+      "key": " 󰋊  Disk",
+      "keyColor": "#FF8FB1",
+      "folders": "/"
+    },
+    {
+      "type": "localip",
+      "key": " 󰩟  Local IP",
+      "keyColor": "#D9B8FF"
+    },
+    "break"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "manifest_version": 3,
+  "name": "Hello Kitty (rice)",
+  "version": "1.2",
+  "description": "Pastel Hello Kitty night: lavender-dark tabs and toolbar, pink and baby-blue accents, light-blue text.",
+  "theme": {
+    "images": {
+      "theme_ntp_background": "images/ntp.jpg"
+    },
+    "colors": {
+      "frame": [
+        50,
+        48,
+        74
+      ],
+      "frame_inactive": [
+        46,
+        44,
+        66
+      ],
+      "frame_incognito": [
+        44,
+        36,
+        56
+      ],
+      "frame_incognito_inactive": [
+        40,
+        33,
+        51
+      ],
+      "toolbar": [
+        62,
+        58,
+        90
+      ],
+      "toolbar_text": [
+        214,
+        238,
+        248
+      ],
+      "toolbar_button_icon": [
+        168,
+        216,
+        234
+      ],
+      "tab_text": [
+        255,
+        181,
+        232
+      ],
+      "tab_background_text": [
+        200,
+        226,
+        240
+      ],
+      "tab_background_text_inactive": [
+        180,
+        206,
+        222
+      ],
+      "bookmark_text": [
+        251,
+        211,
+        233
+      ],
+      "omnibox_background": [
+        50,
+        48,
+        74
+      ],
+      "omnibox_text": [
+        214,
+        238,
+        248
+      ],
+      "ntp_background": [
+        50,
+        48,
+        74
+      ],
+      "ntp_text": [
+        214,
+        238,
+        248
+      ],
+      "ntp_link": [
+        168,
+        216,
+        234
+      ],
+      "ntp_header": [
+        255,
+        181,
+        232
+      ],
+      "button_background": [
+        255,
+        181,
+        232,
+        0.0
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.54,
+        0.55,
+        0.8
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat"
+    }
+  }
+}

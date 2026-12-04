@@ -1,0 +1,80 @@
+# Hello Kitty rice: Halloy theme (same colours as the bar, launcher and Burrow)
+# pink #FFB5E8 = active window, blue #A8D8EA = inactive windows, dusty pink #E8A0B4, deep blue #6FA9C6
+
+[general]
+background = "#221C2A"
+border = "#3A3147"
+horizontal_rule = "#3A3147"
+horizontal_rule_text = "#8E86A0"
+scrollbar = "#4A3F5A"
+unread_indicator = "#A8D8EA"
+highlight_indicator = "#FFB5E8"
+
+[text]
+primary = "#FBD3E9"
+secondary = "#B9C9D6"
+tertiary = "#8E86A0"
+success = "#A8E6CF"
+error = "#FF9AA2"
+warning = "#FFE066"
+info = "#A8D8EA"
+debug = "#8E86A0"
+trace = "#7A7290"
+
+[buttons.primary]
+background = "#6E4A66"
+background_hover = "#83587A"
+background_selected = "#5A3C54"
+background_selected_hover = "#6E4A66"
+border_active = "#FFB5E8"
+
+[buttons.secondary]
+background = "#2A2333"
+background_hover = "#352C40"
+background_selected = "#3A3147"
+background_selected_hover = "#463B55"
+border_active = "#A8D8EA"
+
+[buffer]
+action = "#E8A0B4"
+background = "#221C2A"
+background_text_input = "#2A2333"
+background_title_bar = "#2A2333"
+border = "#3A3147"
+border_selected = "#E8A0B4"
+code = "#A8D8EA"
+focus_border = "#FFB5E8"
+focus_background = "#2A2333"
+highlight = "#4A3048"
+nickname = "#E8A0B4"
+nickname_offline = "#7A7290"
+self_message = "#A8D8EA"
+selection = "#4A3F5A"
+timestamp = "#8E86A0"
+topic = "#B9C9D6"
+url = "#6FA9C6"
+backlog_rule = "#3A3147"
+backlog_rule_text = "#8E86A0"
+date_rule = "#3A3147"
+date_rule_text = "#E8A0B4"
+
+[buffer.server_messages]
+default = "#B9C9D6"
+
+[formatting]
+white = "#FBD3E9"
+black = "#221C2A"
+blue = "#A8D8EA"
+green = "#A8E6CF"
+red = "#FF9AA2"
+brown = "#D2A98E"
+magenta = "#E8A0B4"
+orange = "#FFC9A8"
+yellow = "#FFE066"
+lightgreen = "#C4EBD5"
+cyan = "#A7D8F0"
+lightcyan = "#CFE6F0"
+lightblue = "#B8C4FF"
+pink = "#FFB5E8"
+grey = "#8E86A0"
+lightgrey = "#B9C9D6"

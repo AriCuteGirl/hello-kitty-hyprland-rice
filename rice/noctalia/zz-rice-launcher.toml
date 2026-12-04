@@ -1,0 +1,41 @@
+# Hello Kitty rice: the Noctalia launcher (Super + .)
+# Edit, save, then run:  hypr-rice apply hello-kitty
+# Docs: https://docs.noctalia.dev/noctalia/launcher/
+#
+# COLOURS are not in here. The launcher uses the palette:
+#   noctalia/palettes/HelloKitty.json
+#   mSurface = background, mOnSurface = text, mPrimary = selected app highlight,
+#   mSurfaceVariant = search box / rows, mOutline = borders
+#
+# HEADS UP: Noctalia's Settings window saves its own choices in
+# ~/.local/state/noctalia/settings.toml, and that file WINS over this one.
+# Right now it sets: layout, category_icons_only and pinned.
+# Change those three in Noctalia Settings -> Panels -> Launcher instead.
+
+[shell.launcher]
+
+# ---------- shape ----------
+# layout = "simple"          # "simple" = small box 560x500, "full" = big panel with tabs  (set in Settings!)
+width = 760                  # full layout only: panel width in px (560 - 1100)
+search_position = "bottom"   # full layout only: search bar "top" or "bottom"
+default_view = "recent"      # full layout only: "recent", "pinned", "all" or "categories"
+
+# ---------- what shows ----------
+categories = true            # simple layout: the category chips (All / Recent / Games ...)
+# category_icons_only = true # categories as icons without text  (set in Settings!)
+show_navigation_labels = true  # full layout: text on the view tabs
+show_settings_button = true    # full layout: settings button
+show_session_button = true     # full layout: power/session button
+show_icons = true            # app icons in the list
+show_app_origin_indicator = true  # little Flatpak / Nix / AppImage badge on icons
+show_app_actions = false     # extra app actions (e.g. "New private window") under apps
+
+# ---------- size / style ----------
+compact = false              # true = smaller icons, tighter rows, no second line
+app_grid = false            # true = icon grid like a phone, false = list
+colorize_icons = false       # true = tint all app icons one colour ([shell] app_icon_color)
+
+# ---------- behaviour ----------
+track_usage = true           # remember what you open (needed for "Recent")
+sort_by_usage = true         # apps you use a lot go to the top
+ignore_mouse = false         # true = keyboard only

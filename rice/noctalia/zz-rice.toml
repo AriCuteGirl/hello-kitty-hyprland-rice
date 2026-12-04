@@ -1,0 +1,18 @@
+# Hello Kitty rice: Noctalia overlay.
+# Noctalia merges every *.toml here alphabetically, so this file (zz-) is applied after your own config.
+
+[theme]
+source = "custom"
+custom_palette = "HelloKitty"
+
+[shell]
+font_family = "Nunito, JetBrains Mono Nerd Font, Noto Sans, Noto Sans CJK JP"
+
+[bar.default]
+background_opacity = 0.75
+compositor_blur = true
+radius = 10
+capsule_radius = 12
+shadow = false
+border = "#F8A5C2"
+border_width = 2.7
