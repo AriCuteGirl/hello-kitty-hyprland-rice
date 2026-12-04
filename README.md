@@ -14,7 +14,7 @@ A pastel Hello Kitty rice for **Hyprland 0.57+** (Lua config) with the Noctalia 
 | fastfetch | your Hello Kitty picture, pastel keys |
 | Lock screen | lavender polka dots, rounded clock card, pink password ring |
 | Halloy (IRC) | theme *Hello Kitty* |
-| Spotify (Spicetify) | theme *HelloKitty* |
+| Spotify (Spicetify) | theme *HelloKitty*: your own background picture behind see-through panels, with transparency sliders |
 | Fuzzel | your own fuzzel look, recoloured |
 | Wallpaper | left alone: keeps whatever you have |
 
@@ -35,7 +35,9 @@ Needs: `ttf-nunito` (bar and lock-screen font), `ttf-jetbrains-mono-nerd`, `noto
 ### Optional parts
 
 - **Halloy**: set `theme = "Hello Kitty"` at the top of `~/.config/halloy/config.toml`.
-- **Spicetify**: `spicetify config current_theme HelloKitty color_scheme HelloKitty && spicetify apply`.
+- **Spicetify**: `spicetify config current_theme HelloKitty color_scheme HelloKitty extensions hk-background.js && spicetify apply`.
+  For a background picture, put any image at `~/.config/spicetify/Themes/HelloKitty/assets/background.jpg` (none ships here) and run `spicetify apply` again.
+  The ◐ button in Spotify's top bar opens sliders for how bright the picture is and how see-through the panels are.
 - **Brave**: `brave://extensions` → Developer mode → **Load unpacked** → pick the `brave-theme` folder.
 
 ## Pictures

@@ -75,6 +75,10 @@
     {
       "src": "spicetify/user.css",
       "dest": "~/.config/spicetify/Themes/HelloKitty/user.css"
+    },
+    {
+      "src": "spicetify/hk-background.js",
+      "dest": "~/.config/spicetify/Extensions/hk-background.js"
     }
   ],
   "wallpaper": {

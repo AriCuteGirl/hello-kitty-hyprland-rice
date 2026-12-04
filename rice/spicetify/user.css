@@ -14,3 +14,92 @@
 
 /* links and the "now playing" song name in dusty pink */
 .main-trackInfo-name a, .main-trackList-rowTitle[data-encore-id] { color: #E8A0B4; }
+
+
+/* ================= Hello Kitty background =================
+   The picture is assets/background.jpg (Spicetify serves it at xpui.app.spotify.com).
+   It sits ONCE behind the whole app; every area is see-through on top of it.
+   Hooks used: ids, data-testid and page structure, not Spotify's random class names
+   (those change with every Spotify update).
+
+   Change these two with the sliders: profile menu -> "Hello Kitty background".
+   --hk-dim     dark layer over the picture   (0 = plain picture, 1 = no picture)
+   --hk-panel   how solid the areas are       (lower = more picture shows)            */
+:root {
+  --hk-bg: url("https://xpui.app.spotify.com/background.jpg");
+  --hk-dim: 0.45;
+  --hk-panel: 0.40;
+}
+
+/* 1. the picture, behind everything */
+body {
+  background:
+    linear-gradient(rgba(28, 23, 35, var(--hk-dim)), rgba(28, 23, 35, var(--hk-dim))),
+    var(--hk-bg) center / cover no-repeat fixed !important;
+}
+
+/* 2. the solid full-window layer above it: gone */
+#main, .Root, .Root > div:first-child {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+/* 3. every area see-through */
+#global-nav-bar, #Desktop_LeftSidebar_Id, #main-view, #Desktop_PanelContainer_Id,
+.Root > div > div:has(> [data-testid="now-playing-bar"]), [data-testid="now-playing-bar"],
+.Root__nav-bar, .Root__right-sidebar {
+  background-color: rgba(28, 23, 35, var(--hk-panel)) !important;
+  background-image: none !important;
+}
+#global-nav-bar, .Root > div > div:has(> [data-testid="now-playing-bar"]) {
+  background-color: transparent !important;
+}
+#Desktop_PanelContainer_Id > *, .Root__right-sidebar > * {
+  background-color: transparent !important;
+}
+
+/* 4. no coloured headers: the big header colour/blur on home, playlist, album and artist
+   pages, and the sticky bar that turned blue when scrolling */
+#main-view main > div > div:first-child:empty {
+  background: none !important;
+}
+#main-view main > div > div > div:first-child:empty {
+  background: rgba(28, 23, 35, 0.85) !important;
+}
+#main-view [style*="--background-color"],
+#Desktop_PanelContainer_Id [style*="--background-color"] {
+  --background-color: transparent !important;
+}
+[data-testid="entity-header"], [data-testid="action-bar"], [data-testid="overscroll-background"] {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+/* playlist / album / Liked Songs pages: colour layers inside <section>, and the sticky
+   <header> bar that takes the playlist colour when you scroll */
+#main-view main > section > div:empty,
+#main-view main > section > div > div:empty {
+  background: none !important;
+}
+#main-view header > div {
+  background: rgba(28, 23, 35, 0.85) !important;
+}
+#main-view header > div > div:empty {
+  background: none !important;
+}
+
+/* right Now Playing panel: its own slice of the same picture (fixed = lines up exactly) */
+#Desktop_PanelContainer_Id {
+  background:
+    linear-gradient(rgba(28, 23, 35, var(--hk-panel)), rgba(28, 23, 35, var(--hk-panel))),
+    linear-gradient(rgba(28, 23, 35, var(--hk-dim)), rgba(28, 23, 35, var(--hk-dim))),
+    var(--hk-bg) center / cover no-repeat fixed !important;
+}
+
+#Desktop_PanelContainer_Id::before, #Desktop_PanelContainer_Id::after {
+  background: transparent !important;   /* Spotify's solid layer over the panel */
+}
+
+/* 5. soft touches */
+[data-testid="now-playing-bar"] { border-top: 1px solid rgba(255, 181, 232, 0.18); }
+.main-trackList-trackListRow:hover { background: rgba(255, 181, 232, 0.10) !important; }
